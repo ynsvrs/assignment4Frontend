@@ -1,0 +1,189 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #121212;
+}
+
+.text-colour {
+  color: #00bcd4; 
+}
+
+
+.typography-section {
+  max-width: 800px;
+  margin: 50px auto;
+  text-align: center;
+  padding: 20px;
+}
+
+/* mobile */
+h1 {
+  font-size: 1.8rem;
+}
+h2 {
+  font-size: 1.4rem;
+}
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+  h2 {
+    font-size: 1.7rem;
+  }
+  p {
+    font-size: 1.1rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 901px) {
+  h1 {
+    font-size: 2.6rem;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  p {
+    font-size: 1.2rem;
+  }
+}
+
+/* responsive boxes */
+.responsive-layout {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.responsive-layout h2 {
+  margin-bottom: 40px;
+  font-weight: 600;
+  color: #00bcd4;
+}
+
+.box-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.box {
+  background: linear-gradient(135deg, #121212, #1e1e1e);
+  color: #fff;
+  flex: 1 1 30%;
+  max-width: 350px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 188, 212, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(0, 188, 212, 0.5);
+}
+
+.box img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.box h3 {
+  font-size: 1.3rem;
+  color: #00bcd4;
+  margin-bottom: 10px;
+}
+
+.box p {
+  font-size: 1rem;
+  color: #ddd;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .box {
+    flex: 1 1 80%;
+    max-width: 90%;
+  }
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+  .box {
+    flex: 1 1 45%;
+  }
+}
+
+/* Desktop */
+@media (min-width: 901px) {
+  .box {
+    flex: 1 1 30%;
+  }
+}
+
+
+/* portfolio */
+.card {
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* Mobile first (default styles) */
+h2.fw-semibold { 
+  font-size: 1.6rem; 
+}
+.card-title { 
+  font-size: 1.2rem; 
+}
+.card-text { 
+  font-size: 1rem; 
+}
+aside { 
+  margin-top: 20px; 
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+  h2.fw-semibold { 
+    font-size: 2rem; 
+  }
+  .card-title { 
+    font-size: 1.4rem;
+  }
+  .card-text { 
+    font-size: 1.1rem; 
+  }
+  aside { 
+    margin-top: 0; padding: 20px; 
+  }
+}
+
+/* Desktop */
+@media (min-width: 901px) {
+  h2.fw-semibold { 
+    font-size: 2.4rem; 
+  }
+  .card-title { 
+    font-size: 1.6rem; 
+  }
+  .card-text { 
+    font-size: 1.2rem; 
+  }
+  aside { 
+    padding: 30px; 
+  }
+}
+
+
